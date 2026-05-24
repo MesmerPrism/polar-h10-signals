@@ -1,0 +1,15 @@
+[package]
+name = "polar-h10-signals"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Minimal Polar H10 HR/RR, PMD ECG, and PMD ACC protocol helpers."
+readme = "../../../README.md"
+
+[features]
+default = []
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"], optional = true }

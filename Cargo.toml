@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "packages/rust/polar-h10-signals",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/MesmerPrism/polar-h10-signals"

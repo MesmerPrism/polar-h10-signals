@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>PolarH10.Signals</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Mesmer Prism</Authors>
+    <Description>Minimal Polar H10 HR/RR, PMD ECG, and PMD ACC protocol helpers.</Description>
+    <RepositoryUrl>https://github.com/MesmerPrism/polar-h10-signals</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>
